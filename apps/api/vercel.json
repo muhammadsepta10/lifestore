@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nestjs",
+  "buildCommand": "cd ../.. && pnpm turbo run build --filter=@lifestore/api && bash apps/api/scripts/migrasi-saat-build.sh",
+  "regions": [
+    "sin1"
+  ]
+}
