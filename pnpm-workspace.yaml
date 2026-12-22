@@ -7,3 +7,12 @@ onlyBuiltDependencies:
   - "@nestjs/core"
   - esbuild
   - sharp
+
+# Vercel mengompilasi API dengan resolusi symlink yang berbeda dari tsc lokal, sehingga
+# tipe di @types/* (misal Response milik fetch dari undici-types) tidak ketemu di layout
+# pnpm yang terisolasi. Angkat tipe ke node_modules root supaya selalu bisa di-resolve.
+publicHoistPattern:
+  - "*eslint*"
+  - "*prettier*"
+  - "@types/*"
+  - undici-types
