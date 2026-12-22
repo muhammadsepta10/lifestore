@@ -28,6 +28,10 @@ DATABASE_ADMIN_URL=postgres://<pemilik>@<host>/<db> pnpm db:migrate   # tanpa Do
 docker compose --profile tools run --rm migrate                         # dengan Docker
 ```
 
+## Deploy ke Vercel
+
+Alternatif dari VPS (ADR 0005): web dan API sebagai dua proyek Vercel dengan database Neon. Langkahnya di [docs/deploy-vercel.md](docs/deploy-vercel.md).
+
 ## Menjalankan tes
 
 ```sh
